@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Outputs
+outputs/audio/*
+outputs/figures/*
+!outputs/audio/.gitkeep
+!outputs/figures/.gitkeep
+
+# Data
+data/processed/*
+data/generated/*
+!data/processed/.gitkeep
+!data/generated/.gitkeep
